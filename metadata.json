@@ -1,0 +1,5 @@
+{
+  "name": "Master Earning App",
+  "description": "A fun and interactive Scratch & Earn application where users can play daily games like scratch cards and spin the wheel to earn coins, which can be redeemed for rewards. The app features a wallet, transaction history, and a referral system.",
+  "requestFramePermissions": []
+}
